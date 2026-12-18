@@ -1,5 +1,5 @@
 .ai-answer-card {
-    --slds-c-card-color-background: color-mix(in srgb, var(--slds-g-color-accent-1,#0176d3) 5%, var(--slds-g-color-neutral-base-100));
+    --slds-c-card-color-background: var(--slds-g-color-brand-base-95);
     --slds-c-card-color-border: var(--slds-g-color-accent-container-2, #014486);
 }
 
