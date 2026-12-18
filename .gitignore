@@ -2,3 +2,4 @@
 .cursor/
 .sf/
 .sfdx/
+node_modules/
